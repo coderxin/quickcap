@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+*.pyo
+*.pyd
+*.so
+.build/
+.dist/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+.env/
+
+# Jupyter and notebooks
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Editor
+.vscode/
+.idea/
+
+# Media artifacts
+*.mp4
+*.mov
+*.avi
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.srt
+*.vtt
+*.tmp
+*.temp
+
+# MoviePy temp files
+*.mp3.temp
+*.wav.temp
+TEMP_MPY*
+PROJECT.md
